@@ -402,7 +402,7 @@ The first release of lux.js v4 is v4.0.20.
 ### New features
 
 - The synthetic onload time for SPAs can be marked with `LUX.markLoadTime()`, allowing `LUX.send()` to be called later in the page lifecycle.
-- Added the [SpeedCurve RUM Debug Parser](https://speedcurve-metrics.github.io/lux.js/debug-parser.html) to help interpret the debug messages.
+- Added the [SpeedCurve RUM Debug Parser](https://embrace-io.github.io/lux.js/debug-parser.html) to help interpret the debug messages.
 - `LUX.getDebug()` now includes events that help to debug some metrics including LCP, CLS, element timing, and long tasks.
 - Source maps are now available for lux.js.
 
