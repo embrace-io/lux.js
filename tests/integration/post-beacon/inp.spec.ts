@@ -43,7 +43,7 @@ test.describe("POST beacon INP", () => {
   });
 
   test("INP is reset between SPA page transitions", async ({ page }) => {
-    // Note we block for just 60ms to validate a fix for https://github.com/SpeedCurve-Metrics/lux.js/issues/85
+    // Note we block for just 60ms to validate a fix for https://github.com/embrace-io/lux.js/issues/85
     const blockingTime = 60;
     const luxRequests = new RequestInterceptor(page).createRequestMatcher("/store/");
     const inpSupported = await entryTypeSupported(page, "event");
